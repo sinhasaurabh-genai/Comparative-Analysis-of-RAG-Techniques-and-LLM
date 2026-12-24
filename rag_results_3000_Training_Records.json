@@ -1,0 +1,1154 @@
+[
+  {
+    "query": "GEN AI effect on global recession in BFSI domain",
+    "method": "dense",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "at a time when they are being encouraged to invest to stimulate growth. But the current downturn is expected to be nothing like as severe as the previous recession of 2008/09, which spanned more than a year."
+      },
+      {
+        "rank": 2,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "But over time, the stock of so-called 'legacy code' will grow because so many people are working on the projects, causing an abundance. Plus this code will ultimately cause machines to become smarter and learn how to use the legacy code themselves. Using a simulated economy, a recent paper found the value of coders will increase as demand for machines rise. As tech advances, costs will decline to deliver a 'tech boom'. But over time, the stock of so-called 'legacy code' will grow causing demand for new code and high-tech workers to drop and see them replaced by robots . The eventual decline in jobs will limit what young people can save and invest. This means less capital will be available for the future generations and means production could actually fall over time, despite the fact machines are capable of producing goods more efficiently. A robot hotel employee in China is shown . This will cause demand for new code and, thus for high-tech workers, to drop and see such workers"
+      },
+      {
+        "rank": 3,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "lived through historic moments such as the presidency of Ronald Reagan and the end of the Cold War. The Millennial generation (Generation Y) followed Generation X. This cohort was born between the late 1970s and early 1990s. They have reinvented the way we communicate and have been at the forefront of some of the most dynamic sectors of the economy. Now we have entered a period when these two generations are having a major impact on politics. This is a moment, comparable to the one when the Greatest Generation (New Deal and World War II) came of age or the Baby Boom generation (1960s and 1970s) reached maturity and forced the parties to adjust and change the way they did business. The maturation of X and Y will have implications on the process, substance and relative importance of politics compared with other sectors of society. The impact on the process has already been evident in the last two presidential cycles. These generations consume everything via the Internet and all forms of"
+      },
+      {
+        "rank": 4,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "not the 1997--1998 Asian financial crisis all over again. Watch more: UN: Syria's chemical use unacceptable . Two years ago, countries such as Brazil complained their currencies were overvalued and that in turn was undermining export growth. Now we are in midst of the pendulum, and perhaps overshooting in the other direction. That may be today's narrative in a climate of so much uncertainty, but policymakers and energy planners in the region say it is way too early to call an end to the long term trend of rising emerging market demand. Oman's central banker is one of those. \"We think the growth momentum will continue in these countries and there will be demand for Omani oil,\" Al Zadjali told me. The country is banking on it, with BP and the government putting up to $20 billion into a new natural gas field. More tenders for additional exploration are in the pipeline, officials tell me. Oman, perched on the edge of the Arabian Sea, sees itself outside the region's real danger zones,"
+      },
+      {
+        "rank": 5,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "with an equal effort to avoid the potential damage it could wreak. For instance, in the short term, it claims AI may put millions of people out of work. In the long term, it could have the potential to play out like a fictional dystopias in which intelligence greater than humans could begin acting against their programming. The paper uses the example of Junior, the reigning World Computer Chess Champion. Junior can beat every current and, possibly, every future human on the planet. Consequently, his old code has largely put new chess programmers out of business. The eventual decline in high-tech and, potentially, low-tech workers income will limit what young people can save and invest, continued the paper. This means less capital will be available for the future generations and production could actually fall over time, despite the fact machines are capable of producing goods more efficiently. An alternative outcome of this is that high-skilled workers will move into low-skilled, lower"
+      }
+    ],
+    "tavily_web_results": [],
+    "answers": {
+      "gpt-4": {
+        "answer": "I don't know.",
+        "context_tokens": 875
+      },
+      "mistral-7b": {
+        "answer": "Based on the context provided, the text discusses the impact of legacy code and the rise of automation on the economy, including the potential decline in jobs and income for high-tech workers. However, there is no specific mention of the BFSI (Banking, Financial Services, and Insurance) domain or the role of General Artificial Intelligence (Gen AI) in relation to a global recession in this context. Therefore, I don't have a clear answer to your question.",
+        "context_tokens": 1054
+      },
+      "llama-2": {
+        "answer": "I don't know.",
+        "context_tokens": 1109
+      }
+    }
+  },
+  {
+    "query": "GEN AI effect on global recession in BFSI domain",
+    "method": "hybrid",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "at a time when they are being encouraged to invest to stimulate growth. But the current downturn is expected to be nothing like as severe as the previous recession of 2008/09, which spanned more than a year."
+      },
+      {
+        "rank": 2,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "Harry Truman. When he left the White House in 1952, Truman was blamed for the recession and an ugly war in Korea. His approval rate was just 31%. By 1977, Jimmy Carter was hanging Truman's portrait in the White House and the band Chicago sang, \"America needs you, Harry Truman!\" The switch came partly because Truman, like Bush, had a gentle, honest personality that voters looked back on with fondness. But Truman also proved prescient in his conduct of the Cold War. Bush, likewise, might seem a better and more farsighted leader in a few years time. But not yet. In the short term, the two things that will dominate popular memories of Bush are the credit crunch and the Iraq War. John Bolton, Bush's ambassador to the UN, admitted this week that his former employer had left Obama \"a mess\" to clean up. That's an understatement. To be fair, Bush himself faced some events beyond his control: a recession in 2001 and the global collapse of financial institutions in 2007-2008. Nevertheless, on"
+      },
+      {
+        "rank": 3,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "But over time, the stock of so-called 'legacy code' will grow because so many people are working on the projects, causing an abundance. Plus this code will ultimately cause machines to become smarter and learn how to use the legacy code themselves. Using a simulated economy, a recent paper found the value of coders will increase as demand for machines rise. As tech advances, costs will decline to deliver a 'tech boom'. But over time, the stock of so-called 'legacy code' will grow causing demand for new code and high-tech workers to drop and see them replaced by robots . The eventual decline in jobs will limit what young people can save and invest. This means less capital will be available for the future generations and means production could actually fall over time, despite the fact machines are capable of producing goods more efficiently. A robot hotel employee in China is shown . This will cause demand for new code and, thus for high-tech workers, to drop and see such workers"
+      },
+      {
+        "rank": 4,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "are going to take over from humans, no question. If we build these devices to take care of everything for us, eventually they'll think faster than us and they'll get rid of the slow humans to run companies more efficiently. He directly referenced warnings issued by both Elon Musk and Stephen Hawking about the threat AI has on humanity. The pair is part of a group of experts, known collectively as the Future of Life Institute, who recently drafted an open letter saying scientists should seek to head off risks that could wipe out mankind. The authors said there is a 'broad consensus' that AI research is making good progress and would have a growing impact on society. But it issued a stark warning that research into the rewards of AI had to be matched with an equal effort to avoid the potential damage it could wreak. For instance, in the short term, it claims AI may put millions of people out of work. The 64-year-old said: 'Computers are going to take over from humans, no question. If we"
+      },
+      {
+        "rank": 5,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01587,
+        "source": "",
+        "title": "",
+        "text": "lived through historic moments such as the presidency of Ronald Reagan and the end of the Cold War. The Millennial generation (Generation Y) followed Generation X. This cohort was born between the late 1970s and early 1990s. They have reinvented the way we communicate and have been at the forefront of some of the most dynamic sectors of the economy. Now we have entered a period when these two generations are having a major impact on politics. This is a moment, comparable to the one when the Greatest Generation (New Deal and World War II) came of age or the Baby Boom generation (1960s and 1970s) reached maturity and forced the parties to adjust and change the way they did business. The maturation of X and Y will have implications on the process, substance and relative importance of politics compared with other sectors of society. The impact on the process has already been evident in the last two presidential cycles. These generations consume everything via the Internet and all forms of"
+      }
+    ],
+    "tavily_web_results": [],
+    "answers": {
+      "gpt-4": {
+        "answer": "I don't know.",
+        "context_tokens": 903
+      },
+      "mistral-7b": {
+        "answer": "I don't know. The context does not provide information on the specific impact of AI on global recessions, particularly in the BFSI (Banking, Financial Services, and Insurance) domain.",
+        "context_tokens": 1084
+      },
+      "llama-2": {
+        "answer": "I don't know. The context does not provide information about the impact of Generational AI (GEN AI) on the global recession in the BFSI (Banking, Finance, and Insurance) domain.",
+        "context_tokens": 1149
+      }
+    }
+  },
+  {
+    "query": "GEN AI effect on global recession in BFSI domain",
+    "method": "fusion",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "at a time when they are being encouraged to invest to stimulate growth. But the current downturn is expected to be nothing like as severe as the previous recession of 2008/09, which spanned more than a year."
+      },
+      {
+        "rank": 2,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "Harry Truman. When he left the White House in 1952, Truman was blamed for the recession and an ugly war in Korea. His approval rate was just 31%. By 1977, Jimmy Carter was hanging Truman's portrait in the White House and the band Chicago sang, \"America needs you, Harry Truman!\" The switch came partly because Truman, like Bush, had a gentle, honest personality that voters looked back on with fondness. But Truman also proved prescient in his conduct of the Cold War. Bush, likewise, might seem a better and more farsighted leader in a few years time. But not yet. In the short term, the two things that will dominate popular memories of Bush are the credit crunch and the Iraq War. John Bolton, Bush's ambassador to the UN, admitted this week that his former employer had left Obama \"a mess\" to clean up. That's an understatement. To be fair, Bush himself faced some events beyond his control: a recession in 2001 and the global collapse of financial institutions in 2007-2008. Nevertheless, on"
+      },
+      {
+        "rank": 3,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": 0.01639,
+        "source": "https://bfsi.eletsonline.com/gen-ais-impact-on-insurance-a-forward-thinking-approach",
+        "title": "Gen AI's Impact on Insurance: A Forward-Thinking Approach",
+        "text": "# Gen AI’s Impact on Insurance: A Forward-Thinking Approach\nThe insurance sector is highly sensitive to macroeconomic factors. Can you elaborate on the recent impact of global economic slowdown and uncertainties on the insurance industry, and how Coforge is navigating through these challenges?\n\nElets BFSI Leaders Retreat & Awards, Lonavala   Elets BFSI Leaders Retreat & Awards, Lonavala\n\nConsidering recent global economic uncertainties, the insurance industry has faced both challenges and opportunities."
+      },
+      {
+        "rank": 4,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "But over time, the stock of so-called 'legacy code' will grow because so many people are working on the projects, causing an abundance. Plus this code will ultimately cause machines to become smarter and learn how to use the legacy code themselves. Using a simulated economy, a recent paper found the value of coders will increase as demand for machines rise. As tech advances, costs will decline to deliver a 'tech boom'. But over time, the stock of so-called 'legacy code' will grow causing demand for new code and high-tech workers to drop and see them replaced by robots . The eventual decline in jobs will limit what young people can save and invest. This means less capital will be available for the future generations and means production could actually fall over time, despite the fact machines are capable of producing goods more efficiently. A robot hotel employee in China is shown . This will cause demand for new code and, thus for high-tech workers, to drop and see such workers"
+      },
+      {
+        "rank": 5,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "are going to take over from humans, no question. If we build these devices to take care of everything for us, eventually they'll think faster than us and they'll get rid of the slow humans to run companies more efficiently. He directly referenced warnings issued by both Elon Musk and Stephen Hawking about the threat AI has on humanity. The pair is part of a group of experts, known collectively as the Future of Life Institute, who recently drafted an open letter saying scientists should seek to head off risks that could wipe out mankind. The authors said there is a 'broad consensus' that AI research is making good progress and would have a growing impact on society. But it issued a stark warning that research into the rewards of AI had to be matched with an equal effort to avoid the potential damage it could wreak. For instance, in the short term, it claims AI may put millions of people out of work. The 64-year-old said: 'Computers are going to take over from humans, no question. If we"
+      }
+    ],
+    "tavily_web_results": [
+      {
+        "rank": 1,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://bfsi.eletsonline.com/gen-ais-impact-on-insurance-a-forward-thinking-approach",
+        "title": "Gen AI's Impact on Insurance: A Forward-Thinking Approach",
+        "text": "# Gen AI’s Impact on Insurance: A Forward-Thinking Approach\nThe insurance sector is highly sensitive to macroeconomic factors. Can you elaborate on the recent impact of global economic slowdown and uncertainties on the insurance industry, and how Coforge is navigating through these challenges?\n\nElets BFSI Leaders Retreat & Awards, Lonavala   Elets BFSI Leaders Retreat & Awards, Lonavala\n\nConsidering recent global economic uncertainties, the insurance industry has faced both challenges and opportunities."
+      },
+      {
+        "rank": 2,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.alltheresearch.com/blog/risk-scenario-modeling-through-generative-ai-genai-technology-in-the-bfsi-industry",
+        "title": "Risk Scenario Modeling through Generative AI (GenAI) technology in the BFSI industry - AllTheResearch",
+        "text": "# Risk Scenario Modeling through Generative AI (GenAI) technology in the BFSI industry\nGenerative AI revolutionizes risk scenario modeling in BFSI by moving beyond historical data limitations. GenAI algorithms create realistic, synthetic datasets encompassing diverse economic variables, enabling institutions to test strategies against wider, more complex scenarios. This enhances stress testing, risk management, and capital allocation decisions, ultimately strengthening financial stability and resilience against unforeseen market events. [...] Generative AI revolutionizes risk scenario modeling in BFSI by rapidly creating diverse, realistic scenarios that traditional methods miss. This enables more comprehensive stress testing, improved fraud detection, and better prediction of market movements. Ultimately, GenAI allows for more informed risk management decisions and proactive mitigation strategies. [...] \n## Top Trends Impacting GenAI for Risk Scenario Modeling in BFSI:\n* Enhanced Stress Testing: GenAI can simulate complex scenarios and market shocks more realistically than traditional models, potentially leading to:\n  + More accurate risk assessments and capital allocation.\n  + Improved preparedness for unforeseen events."
+      },
+      {
+        "rank": 3,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://bfsi.economictimes.indiatimes.com/news/industry/jp-morgan-predicts-optimistic-global-economic-outlook-for-2025-recession-probability-pegged-at-15-pc/116161329",
+        "title": "Economy News: JP Morgan predicts optimistic global economic outlook for 2025; recession probability pegged at 15 pc, ETBFSI",
+        "text": "bfsi bfsi\n\nGet App\n\nETBFSI Research Editor's View ETBFSI Explains FinTech Diary RBI Gen Z Finance BFSI Videos Blogs More\n\nAI in BFSIUnion Budget 2026Millennial FinanceBFSI MovementBFSI Tech Tales International\n* Integrated Campaigns\n* Bespoke Events\n* Advertorial\n* Virtual Engagement\n* Videos\n* Digital Branding & Awareness\n* More\n* Industry\n* 2 min read [...] \n# JP Morgan predicts optimistic global economic outlook for 2025; recession probability pegged at 15 pc\nNew Delhi [India], December 10 (ANI): JP Morgan outlines an optimistic yet complex global economic outlook for 2025, predicting a low likelihood of recession, estimating only a 15 per cent probability of an economic downturn in the first half of the year.  \n  \nAccording to JP Morgan, the United States is expected to remain the primary growth driver, supported by a strong labor market, healthy credit fundamentals, and significant investments in artificial intelligence (AI). [...] Technological advancements in AI are anticipated to play a pivotal role in shaping markets, with an increased focus on monetization in the coming quarters.\n\nAdvt\n\nMeanwhile, potential shifts in trade, fiscal, and energy policies under the new US administration could introduce elements of uncertainty."
+      },
+      {
+        "rank": 4,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.brillio.com/insights/blog/how-gen-ai-will-forever-change-bfsi",
+        "title": "How Generative AI Is Transforming the BFSI Industry",
+        "text": "# How Gen AI Will Forever Change BFSI\nThanks to ChatGPT, generative AI is experiencing an unprecedented surge in usage, transcending boundaries and captivating industries worldwide, from healthcare to entertainment, finance to manufacturing. Companies and VCs are pouring money into building these large language models. According to McKinsey & Co., artificial intelligence in banking market has the potential to add $4.4 trillion to the global economy annually. [...] \n## 6 Generative AI Use Cases in BFSI\n* Forecasting for complex scenarios.\nTrains forecasting algorithms in the technology in investment banking industry by augmenting sparse data on business performance under certain economic conditions.\n* Stress-testing for investment banking. [...] \nStress-tests balance sheets that contain complex, illiquid financial products. leveraging generative AI in BFSI market for improved precision and lower compliance costs. The technology could help improve the precision of financial stability measures and lower the cost of compliance."
+      },
+      {
+        "rank": 5,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.alltius.ai/glossary/ai-bfsi-industry",
+        "title": "Generative AI – The New Pivot For The BFSI Industry",
+        "text": "The expected growth is a result of its capability to enhance operational efficiency, improve risk management, and provide customized solutions to customers.\n\nThis article explores the impact of Gen AI on BFSI businesses and how it is emerging as the new pivot for the industry. Moreover, it also provides an action plan for the industry stakeholders and emerging BFSI business leaders to develop a robust Gen AI infrastructure within the organization. [...] Employees in BFSI businesses have been dealing with productivity issues for a long time. Manual data searching, competitor analysis, and customer support lead to slower response times, reduced efficiency, and gradually delayed conversion time. This also inhibits them to focus on value creation and customer relationship building. [...] Gen AI technologies have the potential to add between $200-340 billion in annual revenue for the global banking industry, says the McKinsey Global Institute (MGI). Further, Gen AI reduces operational costs and eliminates the need for human intervention by automating routine tasks, like data entry, customer support, and transaction reporting and processing."
+      }
+    ],
+    "answers": {
+      "gpt-4": {
+        "answer": "I don't know.",
+        "context_tokens": 817
+      },
+      "mistral-7b": {
+        "answer": "I don't know. The context does discuss the impact of the global economic slowdown on the insurance industry, but it doesn't specifically mention GEN AI or its effect on the recession in the BFSI domain.",
+        "context_tokens": 1020
+      },
+      "llama-2": {
+        "answer": "I don't know.",
+        "context_tokens": 1084
+      }
+    }
+  },
+  {
+    "query": "Harry Potter actor earnings and spending habits",
+    "method": "dense",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "of doing well, unlike those going by Kevin and Sam. Magical: Men called Daniel have experienced the most luck. Here is Harry Potter actor Daniel Radcliffe . A spokesman for domain name site Siteopia.com, which commissioned the study, said: ‘Although we shouldn’t do it, there is a tendency to make an assumption about someone, perhaps before we’ve even met them. ‘Traditional strong names seem to have more luck in business – even though we don’t get to choose our own first names.’ Barry, George and Harry, however, would probably do better to avoid entrepreneurship. Giles is currently earning the highest annual salary, of more than £42,000, and Alex the lowest, at just over £22,000 a year. Gareth is also a high earner at £39,000 a year, as is Martin on nearly £36,000. Nigel will have attended the most interviews and had an average of five rejections. Men named Justin are most likely to be regretting a business decision or career move. Rick, Gary and Edward are also likely to have regrets"
+      },
+      {
+        "rank": 2,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "into the life of a 30-something Potter. In the new story, the character is described as, \"About to turn 34, there are a couple of threads of silver in the famous Auror's black hair, but he continues to wear the distinctive round glasses that some might say are better suited to a style-deficient 12-year-old.\" Your stories: Growing up with 'Harry Potter' Radcliffe has gone on to some more adult roles, including appearing nude on Broadway. He said his more risque roles may be a bit of a reaction to having been a child star in the family-oriented \"Potter\" films. \"What it is, I played only one character for such a long time, I think there's a little bit of envy and desire to try as many different things as possible,\" Radcliffe said. \"Now that I'm in that position, I'm trying to while the getting is good.\" 'Harry Potter' returns in a J.K. Rowling short story . Sneak peek: Harry Potter's Diagon Alley . Rupert Grint to make Broadway debut ."
+      },
+      {
+        "rank": 3,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "The cost for afternoon tea is £17 per person – £1,530 for 90 guests. Charlie Elphicke, a Tory MP who site on the Public Administration Select Committee, said: ‘Spending charitable funds in this way seems highly inappropriate. These funds are donated to help people in need, not birthday bashes for the great and good.’ Fellow Conservative Priti Patel said: ‘Money held by charities should be used for charitable purposes, not for personal perks and parties.’ Earlier this week an investigation revealed a sharp rise in the number of executives on six-figure salaries at charities that distribute Britain’s foreign aid. Save The Children’s chief executive Justin Forsyth was paid £163,000 last year, Sir Nicholas Young of the British Red Cross earned £184,000 and Dame Barbara Stocking of Oxfam £119,560. While the head of the charity regulator William Shawcross said the revelations ‘risked bringing the charitable world into disrepute’, Sir Stephen hit back at him saying the focus on salaries was"
+      },
+      {
+        "rank": 4,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "and Cornwall; the 23,000-seat Oval cricket ground in London and half of Dartmoor, including its prison. And that, it seems, is just the tip of the iceberg. Of course, the properties do not technically belong to Charles, being owned by either the Queen, one of his charitable foundations, or the Duchy of Cornwall which has properties worth £763 million spread across 131,000 acres and 23 counties. But it does provide the Prince of Wales with a ‘salary’ which rose to a record £19 million last year. It’s also seen as something of a trust fund for Prince William, though Charles has voluntarily paid tax on the Duchy income – £3.4 million in 2013 – for the past 20 years. His property buying has at times raised eyebrows. While he has made canny conservation purchases, he has also spent wildly – such as when he urged his charitable foundation to borrow £20 million to help secure 18th Century Dumfries House after a deal to sell the 2,000-acre property to the Scottish National Trust fell through."
+      },
+      {
+        "rank": 5,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "Shawcross said the revelations ‘risked bringing the charitable world into disrepute’, Sir Stephen hit back at him saying the focus on salaries was a ‘disgraceful distraction.’ In angry television and radio interviews, he said: ‘This simply isn’t an issue for donors. They are more concerned about the outcomes, the performance and the efficiency of these organisations.’ He said the earnings were ‘not excessive’ compared to those of bosses in the private and public sectors, and said the average charity chief executive was paid £58,000. An Acevo spokesman said yesterday: ‘As part of its ongoing work in building stakeholder relationships, Acevo invited its members, parliamentarians and cabinet ministers, national media and other key partners to an event at the House of Lords to mark the 60th birthday of Acevo’s long-standing chief executive. ‘The Acevo board approved these arrangements and covered half the cost. Sir Stephen also asked family and friends to the event, so he paid half the"
+      }
+    ],
+    "tavily_web_results": [],
+    "answers": {
+      "gpt-4": {
+        "answer": "I don't know.",
+        "context_tokens": 1103
+      },
+      "mistral-7b": {
+        "answer": "Daniel Radcliffe, the Harry Potter actor, has gone on to earn varying salaries in his adult roles. He mentioned feeling a desire to try different things after playing one character for a long time. In the context, there is no specific mention of his current earnings or spending habits.",
+        "context_tokens": 1369
+      },
+      "llama-2": {
+        "answer": "I don't know the specific earnings of Harry Potter actors, as that information is not provided in the context you provided. However, I can tell you that Daniel Radcliffe, who played Harry Potter in the film series, has gone on to appear in other roles and has spoken about his experiences as a child star. He has also expressed a desire to try different roles and take advantage of the \"getting is good\" while he is still in a position to do so.",
+        "context_tokens": 1428
+      }
+    }
+  },
+  {
+    "query": "Harry Potter actor earnings and spending habits",
+    "method": "hybrid",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "bm25",
+        "found_by": [
+          "dense",
+          "bm25"
+        ],
+        "rrf_score": 0.03202,
+        "source": "",
+        "title": "",
+        "text": "of doing well, unlike those going by Kevin and Sam. Magical: Men called Daniel have experienced the most luck. Here is Harry Potter actor Daniel Radcliffe . A spokesman for domain name site Siteopia.com, which commissioned the study, said: ‘Although we shouldn’t do it, there is a tendency to make an assumption about someone, perhaps before we’ve even met them. ‘Traditional strong names seem to have more luck in business – even though we don’t get to choose our own first names.’ Barry, George and Harry, however, would probably do better to avoid entrepreneurship. Giles is currently earning the highest annual salary, of more than £42,000, and Alex the lowest, at just over £22,000 a year. Gareth is also a high earner at £39,000 a year, as is Martin on nearly £36,000. Nigel will have attended the most interviews and had an average of five rejections. Men named Justin are most likely to be regretting a business decision or career move. Rick, Gary and Edward are also likely to have regrets"
+      },
+      {
+        "rank": 2,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "part of it,' said Lionsgate Executive Vice President of Global Franchise Management and Strategic Partnerships, Kerry Phelan, and Senior Vice President of Branded Attractions, Jenefer Brown. 'The Lionsgate section of Motiongate Dubai is an important milestone in our ongoing commitment to extend the longevity, broaden the global fan base and enrich the vitality of our most exciting entertainment properties.' If the Hunger Games and Step Up attractions were not enough to draw the crowds, Dubai Parks and Resorts even have plans for Legoland Dubai, the first of its kind in the Middle East. The Wizarding World of Harry Potter in Universal Studios, Orlando, proved that if done correctly, theme parks can tap into a large movie fan base . Fans at the Wizarding World of Harry Potter can walk through a replica Hogwarts Castle, and enjoy three rollercoaster rides . Lionsgate were no doubt spurred on by the success of the Wizarding World of Harry Potter, which opened at Universal Studios, Florida"
+      },
+      {
+        "rank": 3,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "into the life of a 30-something Potter. In the new story, the character is described as, \"About to turn 34, there are a couple of threads of silver in the famous Auror's black hair, but he continues to wear the distinctive round glasses that some might say are better suited to a style-deficient 12-year-old.\" Your stories: Growing up with 'Harry Potter' Radcliffe has gone on to some more adult roles, including appearing nude on Broadway. He said his more risque roles may be a bit of a reaction to having been a child star in the family-oriented \"Potter\" films. \"What it is, I played only one character for such a long time, I think there's a little bit of envy and desire to try as many different things as possible,\" Radcliffe said. \"Now that I'm in that position, I'm trying to while the getting is good.\" 'Harry Potter' returns in a J.K. Rowling short story . Sneak peek: Harry Potter's Diagon Alley . Rupert Grint to make Broadway debut ."
+      },
+      {
+        "rank": 4,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "rides . Lionsgate were no doubt spurred on by the success of the Wizarding World of Harry Potter, which opened at Universal Studios, Florida in 2010. Attracting millions of fans from all over the globe, the attraction, which included Hogwarts Castle and Hogsmeade Village, was a rounding success. Universal opened an extension to the Harry Potter experience, Diagon Alley, last summer which cost an estimated £239million."
+      },
+      {
+        "rank": 5,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01587,
+        "source": "",
+        "title": "",
+        "text": "The cost for afternoon tea is £17 per person – £1,530 for 90 guests. Charlie Elphicke, a Tory MP who site on the Public Administration Select Committee, said: ‘Spending charitable funds in this way seems highly inappropriate. These funds are donated to help people in need, not birthday bashes for the great and good.’ Fellow Conservative Priti Patel said: ‘Money held by charities should be used for charitable purposes, not for personal perks and parties.’ Earlier this week an investigation revealed a sharp rise in the number of executives on six-figure salaries at charities that distribute Britain’s foreign aid. Save The Children’s chief executive Justin Forsyth was paid £163,000 last year, Sir Nicholas Young of the British Red Cross earned £184,000 and Dame Barbara Stocking of Oxfam £119,560. While the head of the charity regulator William Shawcross said the revelations ‘risked bringing the charitable world into disrepute’, Sir Stephen hit back at him saying the focus on salaries was"
+      }
+    ],
+    "tavily_web_results": [],
+    "answers": {
+      "gpt-4": {
+        "answer": "I don't know.",
+        "context_tokens": 963
+      },
+      "mistral-7b": {
+        "answer": "Daniel Radcliffe, the Harry Potter actor, earns varying amounts in different roles. In the context, there is no specific mention of his earnings from acting. Regarding spending, there is no information about his personal spending habits in the context. However, it mentions that he has appeared nude on Broadway and has taken on more adult roles as a reaction to playing Harry Potter for a long time.\n\nAs for charities and spending, the context mentions an investigation revealing high salaries for charity executives, but it does not mention any earnings or spending habits of Daniel Radcliffe in this context.",
+        "context_tokens": 1227
+      },
+      "llama-2": {
+        "answer": "I don't know the specific earnings of Harry Potter actors, as that information is not provided in the context. However, I can tell you that Daniel Radcliffe, who played Harry Potter in the film series, has gone on to appear in other roles and has spoken about his experiences as a child star. He has also expressed a desire to try different things and take advantage of opportunities while he can.",
+        "context_tokens": 1272
+      }
+    }
+  },
+  {
+    "query": "Harry Potter actor earnings and spending habits",
+    "method": "fusion",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "bm25",
+        "found_by": [
+          "dense",
+          "bm25"
+        ],
+        "rrf_score": 0.03202,
+        "source": "",
+        "title": "",
+        "text": "of doing well, unlike those going by Kevin and Sam. Magical: Men called Daniel have experienced the most luck. Here is Harry Potter actor Daniel Radcliffe . A spokesman for domain name site Siteopia.com, which commissioned the study, said: ‘Although we shouldn’t do it, there is a tendency to make an assumption about someone, perhaps before we’ve even met them. ‘Traditional strong names seem to have more luck in business – even though we don’t get to choose our own first names.’ Barry, George and Harry, however, would probably do better to avoid entrepreneurship. Giles is currently earning the highest annual salary, of more than £42,000, and Alex the lowest, at just over £22,000 a year. Gareth is also a high earner at £39,000 a year, as is Martin on nearly £36,000. Nigel will have attended the most interviews and had an average of five rejections. Men named Justin are most likely to be regretting a business decision or career move. Rick, Gary and Edward are also likely to have regrets"
+      },
+      {
+        "rank": 2,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "part of it,' said Lionsgate Executive Vice President of Global Franchise Management and Strategic Partnerships, Kerry Phelan, and Senior Vice President of Branded Attractions, Jenefer Brown. 'The Lionsgate section of Motiongate Dubai is an important milestone in our ongoing commitment to extend the longevity, broaden the global fan base and enrich the vitality of our most exciting entertainment properties.' If the Hunger Games and Step Up attractions were not enough to draw the crowds, Dubai Parks and Resorts even have plans for Legoland Dubai, the first of its kind in the Middle East. The Wizarding World of Harry Potter in Universal Studios, Orlando, proved that if done correctly, theme parks can tap into a large movie fan base . Fans at the Wizarding World of Harry Potter can walk through a replica Hogwarts Castle, and enjoy three rollercoaster rides . Lionsgate were no doubt spurred on by the success of the Wizarding World of Harry Potter, which opened at Universal Studios, Florida"
+      },
+      {
+        "rank": 3,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": 0.01639,
+        "source": "https://www.linkedin.com/posts/benzinga_harry-potter-star-jason-isaacs-is-opening-activity-7387895734949355521-j0CB",
+        "title": "Jason Isaacs on financial mistakes and lifestyle creep | Benzinga posted on the topic | LinkedIn",
+        "text": "# Jason Isaacs on financial mistakes and lifestyle creep\n“Harry Potter” star Jason Isaacs is opening up about his financial missteps, admitting that despite decades of steady Hollywood paychecks, he “pretty much spent everything I earned.” The 62-year-old actor, best known for playing Lucius Malfoy, told New York magazine that even as his income rose, so did his spending. He revealed that while filming “The White Lotus,” he earned about $40,000 per episode but still found himself expanding his expenses to match his pay."
+      },
+      {
+        "rank": 4,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "into the life of a 30-something Potter. In the new story, the character is described as, \"About to turn 34, there are a couple of threads of silver in the famous Auror's black hair, but he continues to wear the distinctive round glasses that some might say are better suited to a style-deficient 12-year-old.\" Your stories: Growing up with 'Harry Potter' Radcliffe has gone on to some more adult roles, including appearing nude on Broadway. He said his more risque roles may be a bit of a reaction to having been a child star in the family-oriented \"Potter\" films. \"What it is, I played only one character for such a long time, I think there's a little bit of envy and desire to try as many different things as possible,\" Radcliffe said. \"Now that I'm in that position, I'm trying to while the getting is good.\" 'Harry Potter' returns in a J.K. Rowling short story . Sneak peek: Harry Potter's Diagon Alley . Rupert Grint to make Broadway debut ."
+      },
+      {
+        "rank": 5,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "rides . Lionsgate were no doubt spurred on by the success of the Wizarding World of Harry Potter, which opened at Universal Studios, Florida in 2010. Attracting millions of fans from all over the globe, the attraction, which included Hogwarts Castle and Hogsmeade Village, was a rounding success. Universal opened an extension to the Harry Potter experience, Diagon Alley, last summer which cost an estimated £239million."
+      }
+    ],
+    "tavily_web_results": [
+      {
+        "rank": 1,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.linkedin.com/posts/benzinga_harry-potter-star-jason-isaacs-is-opening-activity-7387895734949355521-j0CB",
+        "title": "Jason Isaacs on financial mistakes and lifestyle creep | Benzinga posted on the topic | LinkedIn",
+        "text": "# Jason Isaacs on financial mistakes and lifestyle creep\n“Harry Potter” star Jason Isaacs is opening up about his financial missteps, admitting that despite decades of steady Hollywood paychecks, he “pretty much spent everything I earned.” The 62-year-old actor, best known for playing Lucius Malfoy, told New York magazine that even as his income rose, so did his spending. He revealed that while filming “The White Lotus,” he earned about $40,000 per episode but still found himself expanding his expenses to match his pay."
+      },
+      {
+        "rank": 2,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://life.novyny.live/en/massive-fortunes-how-much-did-the-harry-potter-actors-earn-300115.html",
+        "title": "How much did the \"Harry Potter\" cast earn? The largest amounts | Novyny.live",
+        "text": "# Massive fortunes — how much did the \"Harry Potter\" actors earn\n## Fees of the main Harry Potter actors\nThis actor played the role of Harry Potter. At just 12 years old, he earned his first £1 million. Today, his fortune exceeds £96 million. Media note that Radcliffe still receives payments for the role he first played more than 20 years ago.\n\nEmma Watson — over $81 million\n\nThe actress won audiences over by playing Hermione Granger. Her fee amounted to about £67 million. After such a triumph, Watson became one of the most in-demand actresses, with her popularity lasting to this day. [...] Rupert Grint — $48.6 million\n\nGrint played Ron Weasley and became no less popular than Radcliffe and Watson. However, he has the most modest fortune of the legendary trio. For his role in Harry Potter, the actor earned only £21 million.\n\nTom Felton — $19 million [...] The actor who played Draco Malfoy received a fee of about £16 million. Felton admitted that he spent most of the money, indulging in expensive purchases and gifts. He has also repeatedly stated that Harry Potter stole his \"normal\" childhood.\n\nRobert Pattinson — over $97 million\n\nFor his role as Cedric Diggory, Pattinson also received a substantial fee — about £80 million. Moreover, this film became a turning point for him. Harry Potter gave the actor a strong boost to his career.\n\nRead more:"
+      },
+      {
+        "rank": 3,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://fortune.com/2025/06/24/millionaire-jason-isaacs-harry-potter-white-lotus-personal-finance-lifestyle-money-spending",
+        "title": "Jason Isaacs earned millions from starring roles in ‘Harry Potter’ and ‘The White Lotus’—but he says he has ‘pretty much spent’ it all | Fortune",
+        "text": "- Harry Potter and White Lotus star Jason Isaacs says he’s “pretty much spent everything” he’s made over the years starring in billion-dollar box office hits and cult TV shows. With an estimated net worth of $6 million, most of it might be already gone due to “immaturely” spending his wealth. His money habits are in stark contrast to other Hollywood celebrities like Keke Palmer and Sarah Michelle Gellar, who live the good life on a budget. [...] \nWhile many celebrities are coming out of the woodwork to share their thrifty habits, one is admitting he’s already flown through much of his cash. Harry Potter and White Lotus star Jason Isaacs sits on an estimated $6 million fortune—though much of it might be gone. [...] “People will think I have huge stockpiles of money, but sadly, what I’ve done rather immaturely is expand my outgoings to match my incomings and pretty much spent everything I’ve earned over the years,” Isaacs told Vulture in a recent interview."
+      },
+      {
+        "rank": 4,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://theweek.com/harry-potter/71340/harry-potter-actor-spent-earnings-on-drink-girls-and-cars",
+        "title": "Harry Potter actor 'spent earnings on drink, girls and cars' | The Week US",
+        "text": "# Harry Potter actor 'spent earnings on drink, girls and cars'\nMother of Devon Murray, who played Seamus Finnegan, tells court his agent did not do enough to protect him\n\nThe Week Staff\n\n160408_harry_potter.jpg\n\nFollow us\n\nAn actor who earnt €1m (£810,000) playing a boy wizard in the Harry Potter films spent his money on drink, girls and fast cars, his mother told Ireland's High Court yesterday."
+      },
+      {
+        "rank": 5,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://iot-board.blastone.com/article/who-is-the-most-successful-harry-potter-actor-the-untold-rise-of-daniel-radcliffe-beyond-hogwarts",
+        "title": "Who Is the Most Successful Harry Potter Actor? The Untold Rise of Daniel Radcliffe Beyond Hogwarts — Networth Area",
+        "text": "# Who Is the Most Successful Harry Potter Actor? The Untold Rise of Daniel Radcliffe Beyond Hogwarts\n## The Complete Overview of the Most Successful Harry Potter Actor\n### Core Mechanisms: How It Works\nHis early earnings from \\Harry Potter\\ (reportedly $10 million per film) were reinvested into high-ROI ventures, from real estate (he owns properties in London and Los Angeles) to partnerships with brands like \\Warner Bros.\\ and \\Universal\\. His 2020 memoir, \\Daniel’s Book\\, wasn’t just a cash grab—it was a narrative reset, allowing fans to see him as a writer and thinker, not just an actor. The result? A career that’s both commercially viable and artistically respected, a rarity in Hollywood."
+      }
+    ],
+    "answers": {
+      "gpt-4": {
+        "answer": "Harry Potter star Jason Isaacs admitted to financial missteps, stating he \"pretty much spent everything I earned\" despite earning about $40,000 per episode while filming \"The White Lotus.\"",
+        "context_tokens": 900
+      },
+      "mistral-7b": {
+        "answer": "Harry Potter actor Jason Isaacs earned about $40,000 per episode while filming \"The White Lotus,\" but he still found himself expanding his expenses to match his pay. He revealed that he \"pretty much spent everything I earned\" despite decades of steady Hollywood paychecks.",
+        "context_tokens": 1160
+      },
+      "llama-2": {
+        "answer": "I don't know the specific earnings of Harry Potter actors, including Daniel Radcliffe. However, according to the context, Radcliffe has gone on to do more adult roles and has expressed a desire to try different things while he is still in a position to do so.",
+        "context_tokens": 1208
+      }
+    }
+  },
+  {
+    "query": "El Nino effect on Indian subcontinent",
+    "method": "dense",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "and climate change. El Niño is caused by a shift in the distribution of warm water in the Pacific Ocean. Usually the wind blows strongly from east to west, due to the rotation of the Earth, causing water to pile up in the western part of the Pacific. This pulls up colder water from the deep ocean in the eastern Pacific. However, in an El Niño, the winds pushing the water get weaker and cause the warmer water to shift back towards the east. This causes the eastern Pacific to get warmer. But as the ocean temperature is linked to the wind currents, this causes the winds to grow weaker still and so the ocean grows warmer, meaning the El Niño grows. This change in air and ocean currents around the equator can have a major impact on the weather patterns around the globe by creating pressure anomalies in the atmosphere. Last month, the US National Oceanic and Atmospheric Administration now predicts that there is now a 50 to 60 per cent chance El Niño will continue through the summer. For the"
+      },
+      {
+        "rank": 2,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "we can now say that El Niño is here. 'Many climate prediction models show this weak El Niño continuing into summer.' The arrival of this El Niño is considered to be late after scientists last year predicted they were expecting one last year, but the conditions failed to materialise. El Niño is one of the most powerful climate altering phenonoma on the planet. It is the result of the El Niño Southern Oscillation, which is the cycle of warm and cold water across the Pacific Ocean. This cycle occurs at intervals of between two to seven years and can last for nine months to two years. When the ocean is warmer than average for seven to nine months, the NOAA officially classes it as El Niño conditions. Record warm temperatures continued to dominate in the northeast Pacific Ocean and were also notable in the southwest Pacific and parts of the Arctic Seas to the north and northwest of Scandinavia. This graph shos the March average surface temperatures on ocean and land ."
+      },
+      {
+        "rank": 3,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "Some meteorologists, however, have warned that this El Niño could combine with another slow movement of water temperature in the Pacific Ocean called the Pacific Decadal Osciallation (PDO). The PDO reached record levels in December last year and January this year, and should it stay strong, it may combine with El Niño to increase global temperatures. The maps below represent rainfall per cent of normal (left, using a base period of 1961–1990) and precipitation (right, using the period of record). As is typical, precipitation anomalies during March 2015 varied significantly around the world . Mike Halpert, deputy director of NOAA's Climate Prediction Centre, said: 'Based on the persistent observations of above-average sea surface temperatures across the western and central equatorial Pacific Ocean and consistent pattern of sea level pressure, we can now say that El Niño is here. 'Many climate prediction models show this weak El Niño continuing into summer.' The arrival of this El Niño"
+      },
+      {
+        "rank": 4,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "higher than the old record and four-tenths of a degree warmer than January through March of last year. Much of the most abnormal heat has been in the Pacific Ocean and places near it. Seven western U.S. states set records for their hottest first three months of the year, while New York and Vermont set records for the coldest start of a year. The northeastern United States has been one of the few colder-than-normal spots on the globe with entire continents of Asia, Europe, Africa and Australia coming in solidly warmer than normal. Blunden blames the record heat on a combination of El Niño, a blob of record hot water in the Northeast Pacific Ocean and human-caused climate change. Last month, the US National Oceanic and Atmospheric Administration now predicts that there is now a 50 to 60 per cent chance El Niño will continue through the summer. Some meteorologists, however, have warned that this El Niño could combine with another slow movement of water temperature in the Pacific Ocean"
+      },
+      {
+        "rank": 5,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "exist on why the globe is experiencing a warming hiatus, including changes in the way heat is absorbed by the ocean or a period of weak solar activity. Instead of eruptions, some scientists claim one of the causes of the‘plateau’ in sea-surface temperature is a change in the exchange of ocean water. They believe this exchange is occurring between warm, surface waters and cold, deep waters below 2,300ft (700 metres) – as if the warming is ‘hiding’ underwater. Easterly trade winds of the Pacific Ocean have increased significantly over the past two decades and as a result are blowing higher volumes of warm surface sea water to deeper depths. Stronger trade winds blowing from South America to Australia have had the net effect of cooling surface temperatures by a global average of between 0.1°C and 0.2°C, . This would be enough to account for the apparent hiatus in global average temperatures over the past 15 years. The warm water won’t hide below the surface forever: scientists believe"
+      }
+    ],
+    "tavily_web_results": [],
+    "answers": {
+      "gpt-4": {
+        "answer": "I don't know.",
+        "context_tokens": 1029
+      },
+      "mistral-7b": {
+        "answer": "Based on the context provided, the El Niño phenomenon can impact weather patterns in the Indian subcontinent by causing pressure anomalies in the atmosphere. However, the specific effects on the Indian subcontinent are not mentioned in the context. Therefore, I don't have enough information to answer that question with certainty.",
+        "context_tokens": 1244
+      },
+      "llama-2": {
+        "answer": "I don't know the specific details of the El Niño effect on the Indian subcontinent. However, I can tell you that El Niño is a complex climate phenomenon that can have different impacts on different regions around the world, including the Indian subcontinent. El Niño events typically occur every 2-7 years and are characterized by warmer-than-average sea surface temperatures in the eastern Pacific Ocean, which can lead to changes in atmospheric pressure and wind patterns around the globe. These changes can have significant impacts on weather patterns, including increased precipitation in some areas and droughts in others.\n\nIt's important to note that the Indian subcontinent is a large and diverse region, and the impacts of El Niño can vary depending on the specific location within the region. Some areas of the Indian subcontinent, such as the western coast, may experience more precipitation during an El Niño event, while other areas, such as the eastern coast, may experience less precipitation. Additionally, El Niño events can also impact the monsoon season in the Indian subcontinent, which is critical for agriculture and water resources in the region.\n\nTo get more specific information on the potential impacts of El Niño on the Indian subcontinent, I would recommend consulting with climate scientists or meteorologists who specialize in this region. They can provide more detailed",
+        "context_tokens": 1288
+      }
+    }
+  },
+  {
+    "query": "El Nino effect on Indian subcontinent",
+    "method": "hybrid",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "and climate change. El Niño is caused by a shift in the distribution of warm water in the Pacific Ocean. Usually the wind blows strongly from east to west, due to the rotation of the Earth, causing water to pile up in the western part of the Pacific. This pulls up colder water from the deep ocean in the eastern Pacific. However, in an El Niño, the winds pushing the water get weaker and cause the warmer water to shift back towards the east. This causes the eastern Pacific to get warmer. But as the ocean temperature is linked to the wind currents, this causes the winds to grow weaker still and so the ocean grows warmer, meaning the El Niño grows. This change in air and ocean currents around the equator can have a major impact on the weather patterns around the globe by creating pressure anomalies in the atmosphere. Last month, the US National Oceanic and Atmospheric Administration now predicts that there is now a 50 to 60 per cent chance El Niño will continue through the summer. For the"
+      },
+      {
+        "rank": 2,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "from the east after forming in the eastern Pacific. But close to Hawaii, dry air, cooler water and wind shear combine to weaken approaching cyclones, dissipating them before they can become a significant threat, CNN meteorologist Indra Petersons said. Now, however, the water off Hawaii is warmer than usual, and that could keep Iselle at hurricane strength if it hits Hawaii island as expected Thursday, Petersons said. Hawaii's most damaging hurricane in recent decades -- Hurricane Iniki of 1992 -- came during an El Nino year, or a year of above-average sea surface temperatures. This year hasn't met the criteria for El Nino, but it could in the weeks ahead, Petersons said. Iniki killed at least four people and caused about $2 billion in damage when it hit the western Hawaiian island of Kauai, according to the National Oceanic and Atmospheric Administration. School's out; elections still on . The schools on the Big Island and Maui will be closed Friday as residents assess Iselle's"
+      },
+      {
+        "rank": 3,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "we can now say that El Niño is here. 'Many climate prediction models show this weak El Niño continuing into summer.' The arrival of this El Niño is considered to be late after scientists last year predicted they were expecting one last year, but the conditions failed to materialise. El Niño is one of the most powerful climate altering phenonoma on the planet. It is the result of the El Niño Southern Oscillation, which is the cycle of warm and cold water across the Pacific Ocean. This cycle occurs at intervals of between two to seven years and can last for nine months to two years. When the ocean is warmer than average for seven to nine months, the NOAA officially classes it as El Niño conditions. Record warm temperatures continued to dominate in the northeast Pacific Ocean and were also notable in the southwest Pacific and parts of the Arctic Seas to the north and northwest of Scandinavia. This graph shos the March average surface temperatures on ocean and land ."
+      },
+      {
+        "rank": 4,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "left when Fernando Torres was roared on to the pitch to replace Mandzukic. Could El Nino win the game for them? VIDEO Simeone proud to again be in Europe's elite . Suarez's 27th-minute finish took a large deflection which Leverkusen goalkeeper Bernd Leno was unable to stop . The 28-year-old midfielder wheels away in celebration of his first half effort at the Vicente Calderon Stadium . Arda Turan makes the most of the celebrations as Suarez is congratulated by Atletico defender Miranda (right) The Atleti players smother Suarez in front of the home fans following the first goal of the game . Atletico boss Simeone sprints down the touchline after watching Suarez give the home side a first half lead . Real Madrid, Porto, Bayern Munich, Paris Saint-Germain, Monaco, Atletico Madrid . Wednesday: Barcelona (2) vs Man City (1); Borussia Dortmund (1) vs Juventus (2) With the match still on a knife-edge Calhanoglu upended Jesus Gamez and became the third Leverkusen player to be booked. Atletico"
+      },
+      {
+        "rank": 5,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01587,
+        "source": "",
+        "title": "",
+        "text": "Some meteorologists, however, have warned that this El Niño could combine with another slow movement of water temperature in the Pacific Ocean called the Pacific Decadal Osciallation (PDO). The PDO reached record levels in December last year and January this year, and should it stay strong, it may combine with El Niño to increase global temperatures. The maps below represent rainfall per cent of normal (left, using a base period of 1961–1990) and precipitation (right, using the period of record). As is typical, precipitation anomalies during March 2015 varied significantly around the world . Mike Halpert, deputy director of NOAA's Climate Prediction Centre, said: 'Based on the persistent observations of above-average sea surface temperatures across the western and central equatorial Pacific Ocean and consistent pattern of sea level pressure, we can now say that El Niño is here. 'Many climate prediction models show this weak El Niño continuing into summer.' The arrival of this El Niño"
+      }
+    ],
+    "tavily_web_results": [],
+    "answers": {
+      "gpt-4": {
+        "answer": "I don't know.",
+        "context_tokens": 1048
+      },
+      "mistral-7b": {
+        "answer": "I don't know. The context does mention that El Niño can have a major impact on weather patterns around the globe, but it does not specifically discuss its effect on the Indian subcontinent.",
+        "context_tokens": 1301
+      },
+      "llama-2": {
+        "answer": "I don't know.",
+        "context_tokens": 1344
+      }
+    }
+  },
+  {
+    "query": "El Nino effect on Indian subcontinent",
+    "method": "fusion",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "and climate change. El Niño is caused by a shift in the distribution of warm water in the Pacific Ocean. Usually the wind blows strongly from east to west, due to the rotation of the Earth, causing water to pile up in the western part of the Pacific. This pulls up colder water from the deep ocean in the eastern Pacific. However, in an El Niño, the winds pushing the water get weaker and cause the warmer water to shift back towards the east. This causes the eastern Pacific to get warmer. But as the ocean temperature is linked to the wind currents, this causes the winds to grow weaker still and so the ocean grows warmer, meaning the El Niño grows. This change in air and ocean currents around the equator can have a major impact on the weather patterns around the globe by creating pressure anomalies in the atmosphere. Last month, the US National Oceanic and Atmospheric Administration now predicts that there is now a 50 to 60 per cent chance El Niño will continue through the summer. For the"
+      },
+      {
+        "rank": 2,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "from the east after forming in the eastern Pacific. But close to Hawaii, dry air, cooler water and wind shear combine to weaken approaching cyclones, dissipating them before they can become a significant threat, CNN meteorologist Indra Petersons said. Now, however, the water off Hawaii is warmer than usual, and that could keep Iselle at hurricane strength if it hits Hawaii island as expected Thursday, Petersons said. Hawaii's most damaging hurricane in recent decades -- Hurricane Iniki of 1992 -- came during an El Nino year, or a year of above-average sea surface temperatures. This year hasn't met the criteria for El Nino, but it could in the weeks ahead, Petersons said. Iniki killed at least four people and caused about $2 billion in damage when it hit the western Hawaiian island of Kauai, according to the National Oceanic and Atmospheric Administration. School's out; elections still on . The schools on the Big Island and Maui will be closed Friday as residents assess Iselle's"
+      },
+      {
+        "rank": 3,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": 0.01639,
+        "source": "https://testbook.com/question-answer/how-does-el-nino-affect-the-weather--63804f2efcf8e4ce5d5fd80b",
+        "title": "[Solved] How does ‘El Nino’ affect the weather of the Ind",
+        "text": "# How does ‘El Nino’ affect the weather of the Indian subcontinent?\n## Detailed Solution\n- The Spanish immigrants called it El Nino, meaning “the little boy or Child Christ” in Spanish.\n- El Nino refers to the unusual warming of the central and east-central equatorial Pacific Ocean which affects global weather.\n- The warmer waters of the Pacific Ocean cause the winds in various regions to reverse, like the trade winds that come towards India.\n- This change in wind direction leads to warmer winters and summers and a decrease in rainfall during the monsoon. [...] \n- Most of the time, it also leads to drought.\n- El Nino soon came to describe irregular and intense climate changes rather than just the warming of coastal surface waters.\n- When coastal waters become warmer in the eastern tropical Pacific (El Nino), the atmospheric pressure above the ocean decreases.\n- El Nino during winter causes warm conditions over the Indian subcontinent and during summer, it leads to dry conditions and deficient monsoon.\nAdditional Information\n\nLa Nina"
+      },
+      {
+        "rank": 4,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "we can now say that El Niño is here. 'Many climate prediction models show this weak El Niño continuing into summer.' The arrival of this El Niño is considered to be late after scientists last year predicted they were expecting one last year, but the conditions failed to materialise. El Niño is one of the most powerful climate altering phenonoma on the planet. It is the result of the El Niño Southern Oscillation, which is the cycle of warm and cold water across the Pacific Ocean. This cycle occurs at intervals of between two to seven years and can last for nine months to two years. When the ocean is warmer than average for seven to nine months, the NOAA officially classes it as El Niño conditions. Record warm temperatures continued to dominate in the northeast Pacific Ocean and were also notable in the southwest Pacific and parts of the Arctic Seas to the north and northwest of Scandinavia. This graph shos the March average surface temperatures on ocean and land ."
+      },
+      {
+        "rank": 5,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "left when Fernando Torres was roared on to the pitch to replace Mandzukic. Could El Nino win the game for them? VIDEO Simeone proud to again be in Europe's elite . Suarez's 27th-minute finish took a large deflection which Leverkusen goalkeeper Bernd Leno was unable to stop . The 28-year-old midfielder wheels away in celebration of his first half effort at the Vicente Calderon Stadium . Arda Turan makes the most of the celebrations as Suarez is congratulated by Atletico defender Miranda (right) The Atleti players smother Suarez in front of the home fans following the first goal of the game . Atletico boss Simeone sprints down the touchline after watching Suarez give the home side a first half lead . Real Madrid, Porto, Bayern Munich, Paris Saint-Germain, Monaco, Atletico Madrid . Wednesday: Barcelona (2) vs Man City (1); Borussia Dortmund (1) vs Juventus (2) With the match still on a knife-edge Calhanoglu upended Jesus Gamez and became the third Leverkusen player to be booked. Atletico"
+      }
+    ],
+    "tavily_web_results": [
+      {
+        "rank": 1,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://testbook.com/question-answer/how-does-el-nino-affect-the-weather--63804f2efcf8e4ce5d5fd80b",
+        "title": "[Solved] How does ‘El Nino’ affect the weather of the Ind",
+        "text": "# How does ‘El Nino’ affect the weather of the Indian subcontinent?\n## Detailed Solution\n- The Spanish immigrants called it El Nino, meaning “the little boy or Child Christ” in Spanish.\n- El Nino refers to the unusual warming of the central and east-central equatorial Pacific Ocean which affects global weather.\n- The warmer waters of the Pacific Ocean cause the winds in various regions to reverse, like the trade winds that come towards India.\n- This change in wind direction leads to warmer winters and summers and a decrease in rainfall during the monsoon. [...] \n- Most of the time, it also leads to drought.\n- El Nino soon came to describe irregular and intense climate changes rather than just the warming of coastal surface waters.\n- When coastal waters become warmer in the eastern tropical Pacific (El Nino), the atmospheric pressure above the ocean decreases.\n- El Nino during winter causes warm conditions over the Indian subcontinent and during summer, it leads to dry conditions and deficient monsoon.\nAdditional Information\n\nLa Nina"
+      },
+      {
+        "rank": 2,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.sciencedirect.com/science/article/abs/pii/S0921818113000404",
+        "title": "https://www.sciencedirect.com/science/article/abs/pii/S0921818113000404",
+        "text": "*   •During El Nino the zonal circulation over the Indian subcontinent gains strength. \n*   •Mean air flow at 700 hPa gets intensified from Arabian Peninsula towards India. \n*   •Strong upper level subsidence converges these aerosols over the Indian region. \n*   •Warm SST anomalies at Nino 3.4 region influence this zonal circulation. \n*   •Zonal circulation gets suppressed during La Nina decreasing aerosol concentration. [...] Abstract\n\nIn this study, the influence of the El Nino Southern Oscillation (ENSO) on the transport, deposition and distribution of absorbing aerosols over the Indian subcontinent during a period of 30 years (1982 to 2011) is investigated. The analysis reveals that the changes in the zonal circulation over the tropics have a significant effect on the aerosol loading over the Indian region. [...] During El Nino conditions, warm SST anomalies cause the zonal circulation to become pronounced with well-defined areas of rising and sinking motion along a mean air flow driven by convection at the west (the Arabian Peninsula), and subsidence to the east (Indian subcontinent). These intense westerlies at 700 hPa altitude transport large quantities of aerosols from the Arabian Peninsula towards the east and deposit them over the Indian subcontinent."
+      },
+      {
+        "rank": 3,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.drishtiias.com/daily-updates/daily-news-editorials/managing-the-el-nino-threat",
+        "title": "Managing the El Niño Threat",
+        "text": "# Managing the El Niño Threat\n## What are the Consequences of an El Niño Year for India??\n  - This creates a descending limb of dry air over the Indian subcontinent, resulting in anomalous high pressure that prevents cloud formation.\n  - E.g., the all-India cumulative rainfall for the southwest monsoon (June-September) is around 42% below the normal average as of late June 2026. This rainfall deficit stems from weak monsoon winds triggered by El Niño. [...] \n- This creates a\n- Intensified Heatwaves and Elongated Summer Windows: El Niño alters the pressure gradients over the Indian Ocean, delaying the standard sea-breeze cooling mechanisms. This results in multi-day heatwaves across Central, Northwestern, and Eastern India, with temperatures frequently crossing 45°C."
+      },
+      {
+        "rank": 4,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.iasgyan.in/daily-current-affairs/enso-39",
+        "title": "ENSO | IAS GYAN",
+        "text": "ENSO and India\n\nEl Nino and La Nina impact India greatly.\n\nEl Nino during winter causes warm conditions over the Indian subcontinent and during summer, it leads to dry conditions and deficient monsoon. Whereas, La Nina results in better than normal monsoons in India."
+      },
+      {
+        "rank": 5,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://elninoguide.com/articles/el-nino-india-monsoon",
+        "title": "El Niño & the Indian Monsoon: Why Rains Falter",
+        "text": "# El Niño and the Indian Monsoon: Why Summer Rains Falter\nEl Niño and the Indian monsoon have a well-documented negative relationship — about 70% of El Niño years since 1950 saw below-normal monsoon rainfall. The mechanism: El Niño shifts the rising branch of the Walker Circulation eastward, suppressing convection over the Indian subcontinent. For a country where 60% of farmland is rain-fed, a weak monsoon means crop failures and GDP hits of 1-2%. But the Indian Ocean Dipole can override El Niño's influence.\n\nContents [...] \n## Why Some El Niños Spare the Monsoon\nThe Indian Ocean Dipole (IOD) can cancel El Niño's suppressive effect. A positive IOD (warm west Indian Ocean, cool east) enhances monsoon convection. When El Niño and positive IOD coincide — 1997 and 2023 — the IOD feeds moisture into the subcontinent, partially offsetting El Niño. For 2026-27, models show a developing positive IOD alongside El Niño — cautiously good news. But IOD forecasts in June have limited skill."
+      }
+    ],
+    "answers": {
+      "gpt-4": {
+        "answer": "El Niño leads to warmer winters and summers, a decrease in rainfall during the monsoon, and often results in drought conditions on the Indian subcontinent.",
+        "context_tokens": 1097
+      },
+      "mistral-7b": {
+        "answer": "El Niño causes warmer winters and summers and a decrease in rainfall during the monsoon season in the Indian subcontinent. It leads to most of the time, drought conditions. This is due to the reversal of wind direction caused by the warmer waters of the Pacific Ocean.",
+        "context_tokens": 1367
+      },
+      "llama-2": {
+        "answer": "I don't know the specific details of the El Niño effect on the Indian subcontinent. However, I can tell you that El Niño is a complex weather pattern that affects global climate, and its impact on different regions can vary. In general, El Niño can lead to warmer winters and summers, as well as a decrease in rainfall during the monsoon season. This can result in drought and other severe weather events. However, the exact impact of El Niño on the Indian subcontinent can depend on various factors, such as the strength of the event and the specific location within the region.",
+        "context_tokens": 1416
+      }
+    }
+  },
+  {
+    "query": "Middle East war and seizure of Strait of Hormuz",
+    "method": "dense",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "Truly, it is a terrifying development. The great religious fissure between Sunni and Shia Muslims that dominates the Middle East has erupted into open conflict in Yemen, the region’s poorest country, threatening to engulf the entire area in a wider war. In a dramatic escalation of the stakes, a Sunni coalition of Arab states led by Saudi Arabia launched airstrikes against Iran-backed Shia Houthi rebels who have swept south through the country. As Yemen veered towards political disintegration, the conflict exploded into a region-wide crisis that could have far-reaching and unpredictable international consequences. Scroll down for video . Saudi Arabia launched airstrikes against Iran-backed Shia Houthi rebels, pictured people gather at the site of an explosion near Sana'a Airport . Brent crude oil prices increased by 6 per cent, for example, since many of the world’s oil shipments pass through or past the Bab el-Mandab Strait linking the Red Sea with the Gulf of Aden. But the far more"
+      },
+      {
+        "rank": 2,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "U.N. staff were evacuated, a United Nations source said. Airport staff said dozens of other foreigners working for international oil companies and NGOs also flew out to Ethiopia and Djibouti. On Friday, the Houthis and allied army units gained their first foothold on Yemen's Arabian Sea coast by seizing Shaqra, 60miles (100km) east of Aden, allowing them to open a new front to march on the south's main city. Riyadh's intervention, a surprise move from a conservative monarchy better known for flexing its muscle in oil markets than through military might, is planned to last a month but could extend for five or six, a Gulf diplomatic source said. He said satellite imagery had shown that the Houthis had repositioned long-range Scud missiles in the north, close to the Saudi border and aimed at Saudi territory. Yemen's Health Ministry said more than 62 people had been killed and 452 wounded in the city since Wednesday, while Human Rights Watch claimed the lives of 'at least' 11 were lost"
+      },
+      {
+        "rank": 3,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "Empire’s most important ports for ships heading to imperial India, and a haven of stability patrolled by officers in pith helmets and colonial shorts — was raked with the sound of gunfire. Just 35 miles to the north, Shia rebels had seized Al Anad air base, which until recently had been used by American counter-terrorism forces to fight terrorists. Yemen sits on the extreme end of the Arabian peninsula, with Saudi Arabia to the north — where the 150,000 Saudi troops are now amassing on its border. An armed member of Houthi militia stands over the rubble of houses which were allegedly destroyed by a Saudi air strike in Sana'a, Yemen . A fierce, tribal society, Yemen has long been torn apart by tribal conflicts. Governing the country has been compared with dancing on the heads of snakes. The Houthis — who belong to a relatively obscure branch of Shia Islam — were largely confined to the north of the country and were contained by the country’s longtime president, Ali Abdullah Saleh, a"
+      },
+      {
+        "rank": 4,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "of Yemeni locals gather around a crater left in the ground following the bombing campaign . Yemenis stage a demonstration in support of the Saudi-led campaign which seeks to halt the advance of the Houthi militia . A group of locals carrying their luggage on the roof of their vehicle flee the Yemeni capital . Residents also said a Houthi convoy of armoured vehicles, tanks and military trucks heading along the coastal road to Aden from Shaqra was attacked by warplanes before dawn. Local residents said the convoy had been stopped, but the Houthis were sending reinforcements to Shaqra and the advance along the main al-Mukalla-Aden road was expected to resume. At an Arab summit in the Egyptian resort of Sharm el-Sheikh, Hadi urged Yemen's army to protect state institutions and obey the orders of Yemen's 'legitimate leadership'. He also underlined the regional dimensions of the conflict, calling the Houthis 'Iran's puppet'. Saudi Arabia's intervention is the latest front in its widening"
+      },
+      {
+        "rank": 5,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": null,
+        "source": "",
+        "title": "",
+        "text": "since many of the world’s oil shipments pass through or past the Bab el-Mandab Strait linking the Red Sea with the Gulf of Aden. But the far more pressing concern is whether we are now seeing a proxy war in Yemen between its neighbour Saudi Arabia, the leading Sunni power, and Iran, the leading Shia power, explode into a regional conflict that could sweep us all up in its wake. Saudi warplanes targeted Houthi positions in the country’s capital Sana’a killing 18 civilians and injuring many more. Britain and America supported the Saudi-led military intervention in Yemen as the coalition deployed 100 fighter jets and amassed 150,000 soldiers to fight in the region. Another nine Sunni states joined the offensive, including the United Arab Emirates, Kuwait and Qatar, pledging to send aircraft to bomb targets, with Egypt deploying ships. Anticipating the worsening situation, British elite soldiers — in Yemen to train government troops to fight Al Qaeda, which has established its most"
+      }
+    ],
+    "tavily_web_results": [],
+    "answers": {
+      "gpt-4": {
+        "answer": "I don't know.",
+        "context_tokens": 1061
+      },
+      "mistral-7b": {
+        "answer": "The context discusses a conflict between Sunni and Shia Muslims in Yemen, which has led to airstrikes by a Sunni coalition of Arab states against Iran-backed Shia Houthi rebels. The crisis in Yemen could have far-reaching international consequences, including an increase in Brent crude oil prices due to the strategic location of Yemen's ports and the Bab el-Mandab Strait. However, there is no mention of the Strait of Hormuz in the context.",
+        "context_tokens": 1336
+      },
+      "llama-2": {
+        "answer": "I don't know.",
+        "context_tokens": 1423
+      }
+    }
+  },
+  {
+    "query": "Middle East war and seizure of Strait of Hormuz",
+    "method": "hybrid",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "bm25",
+        "found_by": [
+          "dense",
+          "bm25"
+        ],
+        "rrf_score": 0.03227,
+        "source": "",
+        "title": "",
+        "text": "Truly, it is a terrifying development. The great religious fissure between Sunni and Shia Muslims that dominates the Middle East has erupted into open conflict in Yemen, the region’s poorest country, threatening to engulf the entire area in a wider war. In a dramatic escalation of the stakes, a Sunni coalition of Arab states led by Saudi Arabia launched airstrikes against Iran-backed Shia Houthi rebels who have swept south through the country. As Yemen veered towards political disintegration, the conflict exploded into a region-wide crisis that could have far-reaching and unpredictable international consequences. Scroll down for video . Saudi Arabia launched airstrikes against Iran-backed Shia Houthi rebels, pictured people gather at the site of an explosion near Sana'a Airport . Brent crude oil prices increased by 6 per cent, for example, since many of the world’s oil shipments pass through or past the Bab el-Mandab Strait linking the Red Sea with the Gulf of Aden. But the far more"
+      },
+      {
+        "rank": 2,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "the US government had defense and other ties with the Marshall Islands, US officials were 'in discussion with the Marshall Islands on the way ahead,' he said. 'The Republic of Marshall Islands has requested assistance for the release of the Maersk ship, and again, we're in communication with them about how best to expect that outcome,' State Department spokeswoman Marie Harf said. But US officials said privately that no military action was imminent. According to the ship-tracking site MarineTraffic.com, the 52,600-ton cargo vessel, which was built last year, departed from Ambarli, Turkey April 8 en route to Jebel Ali in the United Arab Emirates. Peacekeeper: A US destroyer, the USS Farragut (pictured), and an aircraft to the area of the incident to monitor the situation . A map of the vessel's route shows that it abruptly changed course in the Strait of Hormuz this morning and was heading to the Iranian port of Bandar Abbas. New of the seizure and action against another vessel comes"
+      },
+      {
+        "rank": 3,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "U.N. staff were evacuated, a United Nations source said. Airport staff said dozens of other foreigners working for international oil companies and NGOs also flew out to Ethiopia and Djibouti. On Friday, the Houthis and allied army units gained their first foothold on Yemen's Arabian Sea coast by seizing Shaqra, 60miles (100km) east of Aden, allowing them to open a new front to march on the south's main city. Riyadh's intervention, a surprise move from a conservative monarchy better known for flexing its muscle in oil markets than through military might, is planned to last a month but could extend for five or six, a Gulf diplomatic source said. He said satellite imagery had shown that the Houthis had repositioned long-range Scud missiles in the north, close to the Saudi border and aimed at Saudi territory. Yemen's Health Ministry said more than 62 people had been killed and 452 wounded in the city since Wednesday, while Human Rights Watch claimed the lives of 'at least' 11 were lost"
+      },
+      {
+        "rank": 4,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "in the Strait of Hormuz this morning and was heading to the Iranian port of Bandar Abbas. New of the seizure and action against another vessel comes amid heightened tensions in the Gulf, fuelled by the Yemen conflict and high-stakes diplomacy between Washington and Tehran over Iran's nuclear program. In October 2012, Maersk announced a halt to its activities in Iran after Western oil and financial sanctions were slapped on the country over its controversial nuclear program. The ship was operated by Rickmers Ship Management, with head offices in Singapore and Hamburg, and was carrying cargo for Maersk Line, the group's shipping unit which had chartered the vessel. A spokesman for the Danish group said the Maersk Tigris does not belong to the company and it does not employ the crew. The shipping group A.P. Moeller-Maersk also said Wednesday that the crew was safe but it remained tight-lipped about any commercial dispute."
+      },
+      {
+        "rank": 5,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01587,
+        "source": "",
+        "title": "",
+        "text": "Empire’s most important ports for ships heading to imperial India, and a haven of stability patrolled by officers in pith helmets and colonial shorts — was raked with the sound of gunfire. Just 35 miles to the north, Shia rebels had seized Al Anad air base, which until recently had been used by American counter-terrorism forces to fight terrorists. Yemen sits on the extreme end of the Arabian peninsula, with Saudi Arabia to the north — where the 150,000 Saudi troops are now amassing on its border. An armed member of Houthi militia stands over the rubble of houses which were allegedly destroyed by a Saudi air strike in Sana'a, Yemen . A fierce, tribal society, Yemen has long been torn apart by tribal conflicts. Governing the country has been compared with dancing on the heads of snakes. The Houthis — who belong to a relatively obscure branch of Shia Islam — were largely confined to the north of the country and were contained by the country’s longtime president, Ali Abdullah Saleh, a"
+      }
+    ],
+    "tavily_web_results": [],
+    "answers": {
+      "gpt-4": {
+        "answer": "The context discusses the conflict in Yemen, where a Sunni coalition led by Saudi Arabia is conducting airstrikes against Iran-backed Shia Houthi rebels. It also mentions heightened tensions in the Gulf, particularly in the Strait of Hormuz, amid the Yemen conflict and diplomatic issues related to Iran's nuclear program. However, it does not provide specific details about a war in the Middle East or the seizure of the Strait of Hormuz. Therefore, I don't know.",
+        "context_tokens": 1051
+      },
+      "mistral-7b": {
+        "answer": "The Middle East is experiencing a conflict between Sunni and Shia Muslims in Yemen, which has led to airstrikes by a Sunni coalition of Arab states against Iran-backed Shia Houthi rebels. This crisis has the potential to engulf the entire region and have unpredictable international consequences. The seizure of a cargo vessel, the Maersk Tigris, in the Strait of Hormuz is among the new developments in this crisis. The US is in communication with the Marshall Islands regarding the situation, but no military action is imminent. The Houthis have gained a foothold on Yemen's Arabian Sea coast and have repositioned long-range Scud missiles near the Saudi border. The conflict in Yemen and heightened tensions in the Gulf are fueling diplomatic tensions between Washington and Tehran over Iran's nuclear program. The Maersk Tigris was carrying cargo for Maersk Line but does not belong to the company and its crew is safe.",
+        "context_tokens": 1316
+      },
+      "llama-2": {
+        "answer": "I don't know the answer to your question. The context provided does not mention a war in the Middle East or the seizure of the Strait of Hormuz. It does mention a conflict in Yemen between Sunni and Shia Muslims, but it does not provide any information about a wider war in the Middle East or the seizure of the Strait of Hormuz.",
+        "context_tokens": 1380
+      }
+    }
+  },
+  {
+    "query": "Middle East war and seizure of Strait of Hormuz",
+    "method": "fusion",
+    "top_k": 5,
+    "top_results": [
+      {
+        "rank": 1,
+        "origin": "bm25",
+        "found_by": [
+          "dense",
+          "bm25"
+        ],
+        "rrf_score": 0.03227,
+        "source": "",
+        "title": "",
+        "text": "Truly, it is a terrifying development. The great religious fissure between Sunni and Shia Muslims that dominates the Middle East has erupted into open conflict in Yemen, the region’s poorest country, threatening to engulf the entire area in a wider war. In a dramatic escalation of the stakes, a Sunni coalition of Arab states led by Saudi Arabia launched airstrikes against Iran-backed Shia Houthi rebels who have swept south through the country. As Yemen veered towards political disintegration, the conflict exploded into a region-wide crisis that could have far-reaching and unpredictable international consequences. Scroll down for video . Saudi Arabia launched airstrikes against Iran-backed Shia Houthi rebels, pictured people gather at the site of an explosion near Sana'a Airport . Brent crude oil prices increased by 6 per cent, for example, since many of the world’s oil shipments pass through or past the Bab el-Mandab Strait linking the Red Sea with the Gulf of Aden. But the far more"
+      },
+      {
+        "rank": 2,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01639,
+        "source": "",
+        "title": "",
+        "text": "the US government had defense and other ties with the Marshall Islands, US officials were 'in discussion with the Marshall Islands on the way ahead,' he said. 'The Republic of Marshall Islands has requested assistance for the release of the Maersk ship, and again, we're in communication with them about how best to expect that outcome,' State Department spokeswoman Marie Harf said. But US officials said privately that no military action was imminent. According to the ship-tracking site MarineTraffic.com, the 52,600-ton cargo vessel, which was built last year, departed from Ambarli, Turkey April 8 en route to Jebel Ali in the United Arab Emirates. Peacekeeper: A US destroyer, the USS Farragut (pictured), and an aircraft to the area of the incident to monitor the situation . A map of the vessel's route shows that it abruptly changed course in the Strait of Hormuz this morning and was heading to the Iranian port of Bandar Abbas. New of the seizure and action against another vessel comes"
+      },
+      {
+        "rank": 3,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": 0.01639,
+        "source": "https://www.ndtv.com/world-news/us-iran-israel-war-iran-calls-us-seizure-of-cargo-ship-near-hormuz-piracy-ceasefire-violation-middle-east-conflict-11381147",
+        "title": "US-Iran-Israel war Iran Calls US Seizure Of Cargo Ship Near Hormuz \"Piracy, Ceasefire Violation\", middle east conflict",
+        "text": "# Iran Calls US Seizure Of Cargo Ship Near Hormuz \"Piracy, Ceasefire Violation\"\nIran Calls US Seizure Of Cargo Ship Near Hormuz \"Piracy, Ceasefire Violation\"\n\nGuided-missile destroyer USS Spruance (DDG 111) intercepted M/V Touska\n\nShow\n\nQuick Read\n\nSummary is AI-generated, newsroom-reviewed\n- The US seized an Iranian cargo ship near the Strait of Hormuz amid a naval blockade\n- Iran's military called the seizure piracy and vowed to respond, risking ceasefire collapse\n- Talks between the US and Iran remain uncertain despite Trump's announcement of negotiations [...] \nThe United States attacked and seized an Iranian-flagged cargo ship it said had tried to evade its naval blockade near the Strait of Hormuz on Sunday, and Iran's joint military command vowed to respond, throwing a fragile ceasefire into question days before it expires.\n\nIt was the first interception since the US blockade of Iranian ports began last week. Iran's joint military command called the armed boarding an act of piracy and a ceasefire violation, the state broadcaster said. [...] Iran had announced the strait's reopening after a 10-day truce between Israel and the Iranian-backed Hezbollah militant group in Lebanon took hold on Friday. But then Trump said the US blockade \"will remain in full force\" until Tehran reaches a deal with the United States. Iran said it would again enforce restrictions it imposed early in the war. On Saturday, Iran fired at ships trying to transit.\n\nFor the Islamic Republic, the strait's closure is perhaps its most po"
+      },
+      {
+        "rank": 4,
+        "origin": "dense",
+        "found_by": [
+          "dense"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "U.N. staff were evacuated, a United Nations source said. Airport staff said dozens of other foreigners working for international oil companies and NGOs also flew out to Ethiopia and Djibouti. On Friday, the Houthis and allied army units gained their first foothold on Yemen's Arabian Sea coast by seizing Shaqra, 60miles (100km) east of Aden, allowing them to open a new front to march on the south's main city. Riyadh's intervention, a surprise move from a conservative monarchy better known for flexing its muscle in oil markets than through military might, is planned to last a month but could extend for five or six, a Gulf diplomatic source said. He said satellite imagery had shown that the Houthis had repositioned long-range Scud missiles in the north, close to the Saudi border and aimed at Saudi territory. Yemen's Health Ministry said more than 62 people had been killed and 452 wounded in the city since Wednesday, while Human Rights Watch claimed the lives of 'at least' 11 were lost"
+      },
+      {
+        "rank": 5,
+        "origin": "bm25",
+        "found_by": [
+          "bm25"
+        ],
+        "rrf_score": 0.01613,
+        "source": "",
+        "title": "",
+        "text": "in the Strait of Hormuz this morning and was heading to the Iranian port of Bandar Abbas. New of the seizure and action against another vessel comes amid heightened tensions in the Gulf, fuelled by the Yemen conflict and high-stakes diplomacy between Washington and Tehran over Iran's nuclear program. In October 2012, Maersk announced a halt to its activities in Iran after Western oil and financial sanctions were slapped on the country over its controversial nuclear program. The ship was operated by Rickmers Ship Management, with head offices in Singapore and Hamburg, and was carrying cargo for Maersk Line, the group's shipping unit which had chartered the vessel. A spokesman for the Danish group said the Maersk Tigris does not belong to the company and it does not employ the crew. The shipping group A.P. Moeller-Maersk also said Wednesday that the crew was safe but it remained tight-lipped about any commercial dispute."
+      }
+    ],
+    "tavily_web_results": [
+      {
+        "rank": 1,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.ndtv.com/world-news/us-iran-israel-war-iran-calls-us-seizure-of-cargo-ship-near-hormuz-piracy-ceasefire-violation-middle-east-conflict-11381147",
+        "title": "US-Iran-Israel war Iran Calls US Seizure Of Cargo Ship Near Hormuz \"Piracy, Ceasefire Violation\", middle east conflict",
+        "text": "# Iran Calls US Seizure Of Cargo Ship Near Hormuz \"Piracy, Ceasefire Violation\"\nIran Calls US Seizure Of Cargo Ship Near Hormuz \"Piracy, Ceasefire Violation\"\n\nGuided-missile destroyer USS Spruance (DDG 111) intercepted M/V Touska\n\nShow\n\nQuick Read\n\nSummary is AI-generated, newsroom-reviewed\n- The US seized an Iranian cargo ship near the Strait of Hormuz amid a naval blockade\n- Iran's military called the seizure piracy and vowed to respond, risking ceasefire collapse\n- Talks between the US and Iran remain uncertain despite Trump's announcement of negotiations [...] \nThe United States attacked and seized an Iranian-flagged cargo ship it said had tried to evade its naval blockade near the Strait of Hormuz on Sunday, and Iran's joint military command vowed to respond, throwing a fragile ceasefire into question days before it expires.\n\nIt was the first interception since the US blockade of Iranian ports began last week. Iran's joint military command called the armed boarding an act of piracy and a ceasefire violation, the state broadcaster said. [...] Iran had announced the strait's reopening after a 10-day truce between Israel and the Iranian-backed Hezbollah militant group in Lebanon took hold on Friday. But then Trump said the US blockade \"will remain in full force\" until Tehran reaches a deal with the United States. Iran said it would again enforce restrictions it imposed early in the war. On Saturday, Iran fired at ships trying to transit.\n\nFor the Islamic Republic, the strait's closure is perhaps its most po"
+      },
+      {
+        "rank": 2,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.ndtv.com/world-news/iran-us-war-raids-near-strait-hormuz-seizure-of-kharg-island-trump-prepares-for-weeks-of-ground-ops-in-iran-11280850",
+        "title": "Iran-US War: Raids Near Strait Hormuz, Seizure Of Kharg Island: Trump Prepares For Weeks Of Ground Ops In Iran",
+        "text": "Raids Near Hormuz, Seizing Kharg: US Prepares For Weeks Of Ground Ops In Iran\n\nNew Delhi:\n\nThe Pentagon is preparing for weeks of ground operations in Iran, including raids on Kharg Island and coastal sites near the Strait of Hormuz, as the war in the Middle East stretched into its fifth week, the Washington Post reported on Saturday. [...] The Post said the Trump administration is discussing the possible seizure of Kharg Island, which is home to Iran's largest oil terminal, and raids into other coastal areas near the Strait of Hormuz, which has been effectively blocked by Tehran since the war in the Middle East began last month, to \"find and destroy weapons\" that can target commercial and military shipping. \n\nCargo ships in the Gulf near the Strait of Hormuz"
+      },
+      {
+        "rank": 3,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://shows.acast.com/battle-lines-israel-gaza/episodes/us-seizure-of-iran-vessel-near-strait-of-hormuz-leaves-cease",
+        "title": "US seizure of Iran vessel near Strait of Hormuz leaves ceasefire in peril - Iran: The Latest | Acast",
+        "text": "# Iran: The Latest\n## US seizure of Iran vessel near Strait of Hormuz leaves ceasefire in peril\nAfter Iran opened and then closed the Strait, attacked an Indian tanker and turned around ships, Donald Trump ordered the seizure of a sanctioned Iranian vessel that was attempting to pass through the US blockade. What followed was a new first for the war: shots fired at the Iranian container ship’s engine and the whole vessel taken into custody."
+      },
+      {
+        "rank": 4,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://www.dw.com/en/iran-war-tehran-says-progress-made-in-talks-with-us/live-76845923?maca=en-rss-en-all-1573-xml-mrss",
+        "title": "Iran war: Tehran vows response to US seizure of cargo ship",
+        "text": "# Iran war: Tehran vows response to US seizure of cargo ship\n## What you need to know\n* US forces took control of Iranian-flagged cargo ship near Strait of Hormuz\n* The Iranian military said it 'will soon respond' to the seizure\n* Iran rejects new peace talks with US in Pakistan, state media reports\n* Trump sends US negotiators to Pakistan to restart talks\n* Iran has closed Strait of Hormuz after reopening it on Friday\n* The ceasefire between US-Israel and Iran is set to expire on Wednesday [...] \n## Oil prices up, stocks down amid Strait of Hormuz standoff\nThe price of Brent crude, the international benchmark, soared as much as 7% to $96.85 a barrel.\n\nThe S&P 500 futures, meanwhile, fell about 0.9%, while the US dollar appreciated against several other currencies, including the euro and the Japanese yen.\n\nThe market movements signal investor concern over the Middle East situation, with Iran shutting the Strait of Hormuz once again amid the continuing US blockade of Iranian ports and ships. [...] \n## IN DEPTH: Mines in the Strait of Hormuz: How dangerous are they?\nOn Friday, German Chancellor Friedrich Merz said his country was prepared to supply mine clearance and maritime reconnaissance to help secure the Strait of Hormuz.\n\nThe same day, Iran's top diplomat Abbas Araghchi declared the critical waterway \"completely open\" for the duration of the Israel-Lebanon ceasefire, and US President Donald Trump likewise said it was \"ready for full passage.\"\n\nThe following day, Iran reversed its decision, shutting the strait again."
+      },
+      {
+        "rank": 5,
+        "origin": "web",
+        "found_by": [
+          "web"
+        ],
+        "rrf_score": null,
+        "source": "https://hormuzmonitor.com/history-of-strait-of-hormuz-tensions",
+        "title": "History of Strait of Hormuz Tensions",
+        "text": "# History of Strait of Hormuz Tensions\n## Post-War Flashpoints and Continuing Tensions\nThe end of the Iran-Iraq war did not end the Strait’s volatility. Key incidents include:\n* July 2021: An Israeli-managed tanker is attacked off Oman’s coast; Israel blames Iran.\n* 2023–2024: Iran seizes three vessels near or in the strait.\n* June 2025: Two tankers collide and catch fire near the strait amid reports of electronic interference."
+      }
+    ],
+    "answers": {
+      "gpt-4": {
+        "answer": "The context discusses the conflict in Yemen involving Sunni and Shia factions, the US seizure of an Iranian cargo ship near the Strait of Hormuz, and heightened tensions in the Gulf due to the Yemen conflict and US-Iran diplomacy.",
+        "context_tokens": 1214
+      },
+      "mistral-7b": {
+        "answer": "The United States seized an Iranian cargo ship near the Strait of Hormuz, leading to Iran's military calling it piracy and a ceasefire violation. Tensions in the Gulf have heightened due to the Yemen conflict and diplomacy between Washington and Tehran over Iran's nuclear program. The Maersk Tigris, an Iranian-flagged vessel carrying cargo for Maersk Line, was intercepted and is currently being held. The US blockade of Iranian ports began last week and has disrupted oil shipments, causing an increase in Brent crude oil prices. The situation remains uncertain with talks between the US and Iran uncertain.",
+        "context_tokens": 1548
+      },
+      "llama-2": {
+        "answer": "I don't know the answer to your question. The context provided does not mention a Middle East war or seizure of the Strait of Hormuz. It does mention a naval blockade and interception of an Iranian-flagged cargo ship, but it does not provide any information about a larger conflict or the seizure of the Strait of Hormuz.",
+        "context_tokens": 1611
+      }
+    }
+  }
+]
